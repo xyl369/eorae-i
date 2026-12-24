@@ -1,0 +1,4 @@
+common readout: 7500 arrays (including rank-deficient and boundary cases), max lhs - rhs 1.7763568394002505e-15
+adaptive trees 2048 directions 3..9, 8 outcomes, min grid-achiever minus tree 0.006144234452840069
+each grid-achiever checked by direct qubit matrices
+3-axis formula grid passed, 101 values of lambda

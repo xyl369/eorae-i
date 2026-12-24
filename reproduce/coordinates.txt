@@ -1,0 +1,6 @@
+512 random references, 1536 Kraus outcomes, 1536 dephasing tests passed.
+Local trace and centered Gram updates, trace budget, singular-value bounds.
+Independent fair trial-type coins, classical memory allowed.
+Design means only, no measurements, no power calculation.
+N=100000, alpha=0.05, q_L=0.791410612, P_L=0.662647290, ceiling=0.652673755
+Logarithmic scan identity checked at six times.

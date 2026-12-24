@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite this software version. The MIT license covers Python code. Numerical results, figures and reproduction instructions are licensed under CC BY 4.0."
+type: software
+title: "EORAE-I numerical software and results for optimal storage and readout of a dephasing qubit with delayed classical information"
+version: "1.0.0"
+doi: "10.5281/zenodo.25596775"
+url: "https://doi.org/10.5281/zenodo.25596775"
+date-released: "2026-12-24"
+license: MIT
+authors:
+  - family-names: "Li"
+    given-names: "Xiaoyi"
+    orcid: "https://orcid.org/0009-0000-0482-2376"
+abstract: "Archive of scripts, inputs, generated results and vector figures for the EORAE-I article. The calculations concern theoretical models. No experimental data were collected."
+keywords:
+  - quantum state discrimination
+  - dephasing
+  - quantum memory
+  - numerical verification

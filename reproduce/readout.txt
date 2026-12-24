@@ -1,0 +1,7 @@
+axis-first path 0.8000000000  detection 0.6712366783
+sign-first path 0.8000000000  detection 0.6348499166
+case 00, detection 0.6160044450
+case 01, detection 0.6063198300
+case 10, detection 0.6063198300
+case 11, detection 0.5974437338
+All explicit protocols passed.

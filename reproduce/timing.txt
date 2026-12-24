@@ -1,0 +1,5 @@
+passive [0.92689152052386 +/- 3.99e-15] [0.92689152052420 +/- 6.88e-16]
+if missed, measure [0.92789941829872 +/- 1.01e-15]
+upper function [0.92875353625872 +/- 3.89e-15] [0.92875353625872 +/- 3.96e-15]
+announced time [0.92886504325635 +/- 2.39e-15] [0.92886504325635 +/- 2.29e-15]
+Certified: passive < feasible <= causal optimum <= ceiling < announced.

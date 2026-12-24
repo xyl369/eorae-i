@@ -1,0 +1,5 @@
+Histories 224 virtual nonzero leaves 5862
+weight 1.5543122e-15
+total weighted equal-determinant residual 4.5734597e-16
+map residual (Pauli basis) 4.1200819e-15
+squared determinant bound excess 5.8286709e-16

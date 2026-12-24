@@ -1,0 +1,3 @@
+# Preserve the original bytes covered by SHA256SUMS.txt.
+* -text
+*.pdf binary

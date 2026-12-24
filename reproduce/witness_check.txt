@@ -1,0 +1,11 @@
+Exact rational certification
+N = 140000 cutoff for 10 sum(Y) + 3 sum(X) >= 361027
+Null type-I upper bound 0.049960548652
+Design alternative type-II upper bound 0.190805978273
+Power > 0.809194 under the specified design alternative.
+These bounds use no calibration error allowance.
+Design checks using floating point
+Two margins, N=100000: q_L=0.7914106118, P_L=0.6626472901
+Pointwise survival ceiling=0.6526737553, mean-only ceiling=0.6658586743
+N=1 physical-basis counterexample: no compensation and compensated values in F
+0.7071067812 and 0.7114582486
